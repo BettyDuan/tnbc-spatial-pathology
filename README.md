@@ -1,6 +1,6 @@
 # Spatial H&E pathology of triple-negative breast cancer
 
-Analysis of **151 TCGA triple-negative breast cancers across 21 sites**, using BCSS regions. Combines UNI embeddings, tissue segmentation, nuclei and cell graphs to study subtype, survival and immune patterns.
+Analysis of **151 TCGA triple-negative breast cancers across 21 sites**, using BCSS regions. Combines UNI embeddings, tissue segmentation, nuclei segmentation (StarDist) and cell graphs (GNN) to study subtype, survival and immune patterns.
 
 ![Study summary](figures/portfolio_bcss_summary.png)
 

@@ -1,0 +1,152 @@
+file,patient,institution,histology,ER_ihc,PR_ihc,HER2_ihc,HER2_fish,stage,age,os_months,pam50,os_event,basal,stage_group
+TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0.2500.png,TCGA-A1-A0SK,A1,"Other, specify",Negative,Negative,Negative,,Stage IIA,54,31.77,Basal,1,1.0,II
+TCGA-A1-A0SP-DX1_xmin6798_ymin53719_MPP-0.2500.png,TCGA-A1-A0SP,A1,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,40,19.19,Basal,0,1.0,II
+TCGA-A2-A04P-DX1_xmin104246_ymin48517_MPP-0.2500.png,TCGA-A2-A04P,A2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIIC,36,18.0,Basal,1,1.0,III
+TCGA-A2-A04Q-DX1_xmin20868_ymin17804_MPP-0.2500.png,TCGA-A2-A04Q,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IA,48,78.35,Basal,0,1.0,I
+TCGA-A2-A04T-DX1_xmin72145_ymin39078_MPP-0.2500.png,TCGA-A2-A04T,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,62,73.78,Basal,0,1.0,II
+TCGA-A2-A0CM-DX1_xmin18562_ymin56852_MPP-0.2500.png,TCGA-A2-A0CM,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,40,24.77,Basal,1,1.0,II
+TCGA-A2-A0D0-DX1_xmin68482_ymin39071_MPP-0.2500.png,TCGA-A2-A0D0,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,60,67.28,Basal,0,1.0,II
+TCGA-A2-A0D2-DX1_xmin96887_ymin22299_MPP-0.2500.png,TCGA-A2-A0D2,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,45,33.74,Basal,0,1.0,II
+TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0.2500.png,TCGA-A2-A0ST,A2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,62,99.11,Basal,0,1.0,II
+TCGA-A2-A0SX-DX1_xmin53791_ymin56683_MPP-0.2500.png,TCGA-A2-A0SX,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,48,50.39,Basal,0,1.0,I
+TCGA-A2-A0T0-DX1_xmin72865_ymin59458_MPP-0.2500.png,TCGA-A2-A0T0,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,59,17.51,Basal,0,1.0,II
+TCGA-A2-A0T2-DX1_xmin63557_ymin56751_MPP-0.2500.png,TCGA-A2-A0T2,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IV,66,8.38,Basal,1,1.0,IV
+TCGA-A2-A0YE-DX1_xmin59206_ymin33505_MPP-0.2500.png,TCGA-A2-A0YE,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,48,18.2,Basal,0,1.0,II
+TCGA-A2-A0YM-DX1_xmin44520_ymin66915_MPP-0.2500.png,TCGA-A2-A0YM,A2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,67,31.7,Basal,0,1.0,II
+TCGA-A2-A1G6-DX1_xmin57706_ymin69514_MPP-0.2500.png,TCGA-A2-A1G6,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,50,16.46,Normal,0,0.0,III
+TCGA-A2-A3XS-DX1_xmin21421_ymin37486_MPP-0.2500.png,TCGA-A2-A3XS,A2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIIA,62,33.9,,1,,III
+TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0.2500.png,TCGA-A2-A3XT,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIB,45,91.0,Basal,0,1.0,II
+TCGA-A2-A3XU-DX1_xmin33329_ymin26157_MPP-0.2500.png,TCGA-A2-A3XU,A2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIB,35,29.96,Basal,1,1.0,II
+TCGA-A2-A3XX-DX1_xmin69942_ymin41560_MPP-0.2500.png,TCGA-A2-A3XX,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,49,47.27,Basal,1,1.0,II
+TCGA-A2-A3XY-DX1_xmin76297_ymin35510_MPP-0.2500.png,TCGA-A2-A3XY,A2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIB,49,35.91,,1,,II
+TCGA-A7-A0CE-DX1_xmin58461_ymin18750_MPP-0.2500.png,TCGA-A7-A0CE,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,57,35.28,Basal,0,1.0,II
+TCGA-A7-A0DA-DX1_xmin43731_ymin18175_MPP-0.2500.png,TCGA-A7-A0DA,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,62,35.64,Basal,0,1.0,II
+TCGA-A7-A26F-DX1_xmin72969_ymin11489_MPP-0.2500.png,TCGA-A7-A26F,A7,"Other, specify",Negative,Negative,Equivocal,Negative,Stage IA,55,24.24,Basal,0,1.0,I
+TCGA-A7-A26G-DX1_xmin77919_ymin10728_MPP-0.2500.png,TCGA-A7-A26G,A7,"Other, specify",Negative,Negative,Negative,,Stage IIA,50,23.72,Basal,0,1.0,II
+TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0.2500.png,TCGA-A7-A26I,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,65,21.71,Basal,0,1.0,II
+TCGA-A7-A4SD-DX1_xmin53807_ymin11871_MPP-0.2500.png,TCGA-A7-A4SD,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,52,14.49,Basal,0,1.0,II
+TCGA-A7-A4SE-DX1_xmin50530_ymin11318_MPP-0.2500.png,TCGA-A7-A4SE,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,54,21.16,Basal,0,1.0,II
+TCGA-A7-A5ZV-DX1_xmin103009_ymin26581_MPP-0.2500.png,TCGA-A7-A5ZV,A7,Infiltrating Carcinoma NOS,Negative,Negative,Equivocal,Negative,Stage IIA,62,12.09,Basal,0,1.0,II
+TCGA-A7-A6VV-DX1_xmin48674_ymin37475_MPP-0.2500.png,TCGA-A7-A6VV,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,51,10.28,Basal,0,1.0,II
+TCGA-A7-A6VW-DX1_xmin69350_ymin15716_MPP-0.2500.png,TCGA-A7-A6VW,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,48,9.36,Basal,0,1.0,II
+TCGA-A7-A6VY-DX1_xmin7308_ymin29955_MPP-0.2500.png,TCGA-A7-A6VY,A7,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,48,8.74,Basal,0,1.0,II
+TCGA-A8-A07C-DX1_xmin23538_ymin17397_MPP-0.2500.png,TCGA-A8-A07C,A8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,57,33.97,,0,,II
+TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0.2500.png,TCGA-A8-A07O,A8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,51,9.99,Basal,0,1.0,II
+TCGA-A8-A08R-DX1_xmin14220_ymin13782_MPP-0.2500.png,TCGA-A8-A08R,A8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIB,52,0.99,Basal,0,1.0,II
+TCGA-A8-A09X-DX1_xmin55379_ymin38394_MPP-0.2500.png,TCGA-A8-A09X,A8,Infiltrating Lobular Carcinoma,Negative,Negative,Negative,Negative,Stage IIIC,62,13.99,Her2,1,0.0,III
+TCGA-AC-A2BK-DX1_xmin15426_ymin8344_MPP-0.2500.png,TCGA-AC-A2BK,AC,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,78,73.0,Basal,0,1.0,III
+TCGA-AC-A2QH-DX1_xmin42173_ymin16859_MPP-0.2500.png,TCGA-AC-A2QH,AC,Metaplastic Carcinoma,Negative,Negative,Negative,,Stage IIB,58,33.02,Basal,0,1.0,II
+TCGA-AC-A2QJ-DX1_xmin36620_ymin8672_MPP-0.2500.png,TCGA-AC-A2QJ,AC,Metaplastic Carcinoma,Negative,Negative,Negative,,Stage IIIB,48,14.65,,1,,III
+TCGA-AC-A6IW-DX1_xmin15387_ymin6222_MPP-0.2500.png,TCGA-AC-A6IW,AC,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,73,13.57,Basal,0,1.0,II
+TCGA-AC-A7VC-DX1_xmin20658_ymin22410_MPP-0.2500.png,TCGA-AC-A7VC,AC,Metaplastic Carcinoma,Negative,Negative,Negative,,Stage IIB,56,0.03,Basal,0,1.0,II
+TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0.2500.png,TCGA-AN-A0AL,AN,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIB,41,7.46,Basal,0,1.0,III
+TCGA-AN-A0AR-DX1_xmin8468_ymin21166_MPP-0.2500.png,TCGA-AN-A0AR,AN,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,55,0.33,Basal,0,1.0,II
+TCGA-AN-A0AT-DX1_xmin31171_ymin35756_MPP-0.2500.png,TCGA-AN-A0AT,AN,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,62,0.33,Basal,0,1.0,II
+TCGA-AN-A0G0-DX1_xmin32741_ymin14546_MPP-0.2500.png,TCGA-AN-A0G0,AN,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,56,0.53,,0,,II
+TCGA-AN-A0XU-DX1_xmin26118_ymin18441_MPP-0.2500.png,TCGA-AN-A0XU,AN,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,54,0.33,Basal,0,1.0,II
+TCGA-AO-A03U-DX1_xmin17362_ymin25363_MPP-0.2500.png,TCGA-AO-A03U,AO,"Other, specify",Negative,Negative,Negative,Negative,Stage I,31,58.9,Normal,1,0.0,I
+TCGA-AO-A0J2-DX1_xmin33561_ymin14515_MPP-0.2500.png,TCGA-AO-A0J2,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IA,41,32.75,Her2,0,0.0,I
+TCGA-AO-A0J4-DX1_xmin17194_ymin10629_MPP-0.2500.png,TCGA-AO-A0J4,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,41,52.14,Basal,0,1.0,I
+TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0.2500.png,TCGA-AO-A0J6,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,61,37.45,Basal,0,1.0,II
+TCGA-AO-A124-DX1_xmin16436_ymin1748_MPP-0.2500.png,TCGA-AO-A124,AO,"Other, specify",Negative,Negative,Negative,,Stage IIA,38,115.18,Basal,0,1.0,II
+TCGA-AO-A128-DX1_xmin11924_ymin4831_MPP-0.2500.png,TCGA-AO-A128,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,61,106.7,Basal,0,1.0,II
+TCGA-AO-A129-DX1_xmin37502_ymin12501_MPP-0.2500.png,TCGA-AO-A129,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIB,29,107.95,Basal,0,1.0,II
+TCGA-AO-A12F-DX1_xmin16484_ymin29374_MPP-0.2500.png,TCGA-AO-A12F,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,36,60.51,Basal,0,1.0,II
+TCGA-AO-A1KR-DX1_xmin19591_ymin37667_MPP-0.2500.png,TCGA-AO-A1KR,AO,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,51,82.56,Basal,0,1.0,II
+TCGA-AQ-A04J-DX1_xmin64631_ymin12074_MPP-0.2500.png,TCGA-AQ-A04J,AQ,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,45,26.91,Basal,0,1.0,II
+TCGA-AQ-A54N-DX1_xmin32440_ymin26558_MPP-0.2500.png,TCGA-AQ-A54N,AQ,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,51,2.56,,0,,II
+TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0.2500.png,TCGA-AR-A0TS,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,46,84.03,Basal,0,1.0,II
+TCGA-AR-A0TU-DX1_xmin88352_ymin23098_MPP-0.2500.png,TCGA-AR-A0TU,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,35,23.29,,0,,II
+TCGA-AR-A0U1-DX1_xmin63681_ymin24922_MPP-0.2500.png,TCGA-AR-A0U1,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,36,133.11,,0,,II
+TCGA-AR-A0U4-DX1_xmin41141_ymin69786_MPP-0.2500.png,TCGA-AR-A0U4,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,54,107.13,Basal,0,1.0,II
+TCGA-AR-A1AI-DX1_xmin38671_ymin10616_MPP-0.2500.png,TCGA-AR-A1AI,AR,Medullary Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,47,108.28,Basal,0,1.0,II
+TCGA-AR-A1AQ-DX1_xmin18171_ymin38296_MPP-0.2500.png,TCGA-AR-A1AQ,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,49,99.24,Basal,0,1.0,II
+TCGA-AR-A1AR-DX1_xmin12708_ymin29100_MPP-0.2500.png,TCGA-AR-A1AR,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,50,17.21,Basal,1,1.0,III
+TCGA-AR-A1AY-DX1_xmin62652_ymin27061_MPP-0.2500.png,TCGA-AR-A1AY,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage I,65,33.71,Basal,0,1.0,I
+TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0.2500.png,TCGA-AR-A256,AR,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,45,93.76,Basal,1,1.0,II
+TCGA-AR-A2LH-DX1_xmin78480_ymin42305_MPP-0.2500.png,TCGA-AR-A2LH,AR,Infiltrating Lobular Carcinoma,Negative,Negative,Equivocal,Negative,Stage III,55,20.24,Normal,1,0.0,III
+TCGA-AR-A2LR-DX1_xmin46540_ymin31961_MPP-0.2500.png,TCGA-AR-A2LR,AR,Metaplastic Carcinoma,Negative,Negative,Negative,,Stage I,49,57.23,,0,,I
+TCGA-AR-A5QQ-DX1_xmin107130_ymin49863_MPP-0.2500.png,TCGA-AR-A5QQ,AR,"Other, specify",Negative,Negative,Negative,,Stage IIIA,68,10.58,Basal,1,1.0,III
+TCGA-BH-A0AV-DX1_xmin77937_ymin57165_MPP-0.2500.png,TCGA-BH-A0AV,BH,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage I,52,59.79,Basal,0,1.0,I
+TCGA-BH-A0B3-DX1_xmin82526_ymin42184_MPP-0.2500.png,TCGA-BH-A0B3,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,53,39.52,Basal,0,1.0,II
+TCGA-BH-A0B9-DX1_xmin62727_ymin56697_MPP-0.2500.png,TCGA-BH-A0B9,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,44,51.64,Basal,0,1.0,I
+TCGA-BH-A0BG-DX1_xmin64019_ymin24975_MPP-0.2500.png,TCGA-BH-A0BG,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage I,73,61.47,Basal,0,1.0,I
+TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0.2500.png,TCGA-BH-A0BL,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage I,35,74.84,Basal,0,1.0,I
+TCGA-BH-A0BW-DX1_xmin42346_ymin30843_MPP-0.2500.png,TCGA-BH-A0BW,BH,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage I,71,77.89,Basal,0,1.0,I
+TCGA-BH-A0E0-DX1_xmin16640_ymin43761_MPP-0.2500.png,TCGA-BH-A0E0,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIC,38,4.4,Basal,0,1.0,III
+TCGA-BH-A0E6-DX1_xmin54786_ymin20002_MPP-0.2500.png,TCGA-BH-A0E6,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IA,69,9.63,Basal,0,1.0,I
+TCGA-BH-A0RX-DX1_xmin69099_ymin22327_MPP-0.2500.png,TCGA-BH-A0RX,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,59,5.58,Basal,0,1.0,II
+TCGA-BH-A0WA-DX1_xmin56581_ymin24774_MPP-0.2500.png,TCGA-BH-A0WA,BH,,Negative,Negative,Negative,,Stage I,82,23.03,Basal,0,1.0,I
+TCGA-BH-A18G-DX1_xmin16831_ymin497_MPP-0.2500.png,TCGA-BH-A18G,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,81,4.89,Basal,0,1.0,I
+TCGA-BH-A18V-DX1_xmin50030_ymin48454_MPP-0.2500.png,TCGA-BH-A18V,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,48,51.12,Basal,1,1.0,II
+TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0.2500.png,TCGA-BH-A1EW,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,38,55.65,LumA,1,0.0,II
+TCGA-BH-A1F6-DX1_xmin53806_ymin49901_MPP-0.2500.png,TCGA-BH-A1F6,BH,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,,51,97.4,Basal,1,1.0,
+TCGA-BH-A1FC-DX1_xmin52216_ymin33355_MPP-0.2500.png,TCGA-BH-A1FC,BH,Medullary Carcinoma,Negative,Negative,Negative,,Stage IIA,78,114.06,Basal,1,1.0,II
+TCGA-BH-A42U-DX1_xmin72053_ymin88645_MPP-0.2500.png,TCGA-BH-A42U,BH,Infiltrating Lobular Carcinoma,Negative,Negative,Negative,,Stage IIA,80,110.51,Normal,0,0.0,II
+TCGA-C8-A12V-DX1_xmin11056_ymin54401_MPP-0.2500.png,TCGA-C8-A12V,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,55,12.65,Basal,0,1.0,II
+TCGA-C8-A131-DX1_xmin43049_ymin10894_MPP-0.2500.png,TCGA-C8-A131,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,82,13.5,Basal,0,1.0,III
+TCGA-C8-A1HJ-DX1_xmin46412_ymin17174_MPP-0.2500.png,TCGA-C8-A1HJ,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,53,0.16,Basal,0,1.0,II
+TCGA-C8-A26X-DX1_xmin8990_ymin27544_MPP-0.2500.png,TCGA-C8-A26X,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,58,12.35,Her2,0,0.0,II
+TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0.2500.png,TCGA-C8-A26Y,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,90,12.94,Her2,0,0.0,II
+TCGA-C8-A27B-DX1_xmin52632_ymin11349_MPP-0.2500.png,TCGA-C8-A27B,C8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,48,14.42,Basal,0,1.0,II
+TCGA-C8-A3M7-DX1_xmin41677_ymin66930_MPP-0.2500.png,TCGA-C8-A3M7,C8,Infiltrating Lobular Carcinoma,Negative,Negative,Negative,,Stage IIIB,60,33.97,LumA,1,0.0,III
+TCGA-D8-A13Z-DX1_xmin30985_ymin49337_MPP-0.2500.png,TCGA-D8-A13Z,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,,51,20.86,Her2,0,0.0,
+TCGA-D8-A142-DX1_xmin62151_ymin41337_MPP-0.2500.png,TCGA-D8-A142,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIB,74,13.96,Basal,0,1.0,II
+TCGA-D8-A143-DX1_xmin52429_ymin19478_MPP-0.2500.png,TCGA-D8-A143,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,51,14.16,Basal,0,1.0,II
+TCGA-D8-A147-DX1_xmin66394_ymin19298_MPP-0.2500.png,TCGA-D8-A147,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,,45,19.19,Basal,0,1.0,
+TCGA-D8-A1JF-DX1_xmin24865_ymin52345_MPP-0.2500.png,TCGA-D8-A1JF,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,79,12.02,Her2,0,0.0,III
+TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0.2500.png,TCGA-D8-A1JG,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,62,52.96,Her2,0,0.0,II
+TCGA-D8-A1JL-DX1_xmin39765_ymin24835_MPP-0.2500.png,TCGA-D8-A1JL,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,72,20.07,Basal,0,1.0,II
+TCGA-D8-A1XK-DX1_xmin26340_ymin50273_MPP-0.2500.png,TCGA-D8-A1XK,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,55,14.49,Basal,0,1.0,II
+TCGA-D8-A1XQ-DX1_xmin61261_ymin33317_MPP-0.2500.png,TCGA-D8-A1XQ,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,69,16.39,Basal,0,1.0,II
+TCGA-D8-A27F-DX1_xmin98787_ymin6725_MPP-0.2500.png,TCGA-D8-A27F,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,40,16.03,Basal,0,1.0,II
+TCGA-D8-A27H-DX1_xmin8738_ymin8063_MPP-0.2500.png,TCGA-D8-A27H,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,72,13.04,Basal,0,1.0,II
+TCGA-D8-A27M-DX1_xmin54473_ymin16109_MPP-0.2500.png,TCGA-D8-A27M,D8,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,59,13.47,Basal,0,1.0,I
+TCGA-E2-A14N-DX1_xmin21383_ymin66838_MPP-0.2500.png,TCGA-E2-A14N,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,37,47.11,Basal,0,1.0,II
+TCGA-E2-A14R-DX1_xmin7751_ymin59308_MPP-0.2500.png,TCGA-E2-A14R,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,62,38.57,Basal,0,1.0,II
+TCGA-E2-A14X-DX1_xmin88836_ymin66393_MPP-0.2500.png,TCGA-E2-A14X,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,55,31.93,Basal,0,1.0,III
+TCGA-E2-A150-DX1_xmin42083_ymin62113_MPP-0.2500.png,TCGA-E2-A150,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,48,63.57,Basal,0,1.0,II
+TCGA-E2-A158-DX1_xmin56083_ymin25872_MPP-0.2500.png,TCGA-E2-A158,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,43,14.78,Basal,0,1.0,II
+TCGA-E2-A159-DX1_xmin38620_ymin28700_MPP-0.2500.png,TCGA-E2-A159,E2,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,50,25.03,Basal,0,1.0,II
+TCGA-E2-A1AZ-DX1_xmin50286_ymin17075_MPP-0.2500.png,TCGA-E2-A1AZ,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Indeterminate,Negative,Stage IIB,63,76.51,Basal,0,1.0,II
+TCGA-E2-A1B6-DX1_xmin16266_ymin50634_MPP-0.2500.png,TCGA-E2-A1B6,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,44,28.48,Basal,0,1.0,II
+TCGA-E2-A1L7-DX1_xmin51554_ymin15424_MPP-0.2500.png,TCGA-E2-A1L7,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,40,60.32,LumB,0,0.0,III
+TCGA-E2-A1LH-DX1_xmin22770_ymin24149_MPP-0.2500.png,TCGA-E2-A1LH,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage I,59,106.67,Basal,0,1.0,I
+TCGA-E2-A1LI-DX1_xmin44715_ymin18434_MPP-0.2500.png,TCGA-E2-A1LI,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIB,57,102.53,Basal,0,1.0,II
+TCGA-E2-A1LK-DX1_xmin75611_ymin27593_MPP-0.2500.png,TCGA-E2-A1LK,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIIC,84,8.74,Basal,1,1.0,III
+TCGA-E2-A1LL-DX1_xmin5783_ymin22777_MPP-0.2500.png,TCGA-E2-A1LL,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,73,43.0,Basal,0,1.0,III
+TCGA-E2-A1LS-DX1_xmin39247_ymin47756_MPP-0.2500.png,TCGA-E2-A1LS,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,46,52.69,,0,,I
+TCGA-E2-A573-DX1_xmin59666_ymin56141_MPP-0.2500.png,TCGA-E2-A573,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IA,48,34.89,Basal,0,1.0,I
+TCGA-E2-A574-DX1_xmin54962_ymin47475_MPP-0.2500.png,TCGA-E2-A574,E2,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,44,38.73,Basal,0,1.0,II
+TCGA-E9-A5FL-DX1_xmin45595_ymin47283_MPP-0.2500.png,TCGA-E9-A5FL,E9,Metaplastic Carcinoma,Negative,Negative,Negative,,Stage IIB,65,0.79,Basal,0,1.0,II
+TCGA-EW-A1OV-DX1_xmin126026_ymin65132_MPP-0.2500.png,TCGA-EW-A1OV,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIB,56,25.92,Her2,0,0.0,II
+TCGA-EW-A1OW-DX1_xmin36101_ymin49680_MPP-0.2500.png,TCGA-EW-A1OW,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,58,22.8,,0,,II
+TCGA-EW-A1P1-DX1_xmin50567_ymin38988_MPP-0.2500.png,TCGA-EW-A1P1,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIIC,68,39.75,Normal,0,0.0,III
+TCGA-EW-A1P4-DX1_xmin17256_ymin35430_MPP-0.2500.png,TCGA-EW-A1P4,EW,Medullary Carcinoma,Negative,Negative,Negative,,Stage IIA,43,29.8,Basal,0,1.0,II
+TCGA-EW-A1P7-DX1_xmin9808_ymin46395_MPP-0.2500.png,TCGA-EW-A1P7,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IIA,59,30.06,Normal,0,0.0,II
+TCGA-EW-A1P8-DX1_xmin15520_ymin26381_MPP-0.2500.png,TCGA-EW-A1P8,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIC,58,7.85,Basal,1,1.0,III
+TCGA-EW-A1PB-DX1_xmin57214_ymin25940_MPP-0.2500.png,TCGA-EW-A1PB,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,70,19.97,Basal,0,1.0,III
+TCGA-EW-A1PH-DX1_xmin3455_ymin52049_MPP-0.2500.png,TCGA-EW-A1PH,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,52,19.94,Basal,0,1.0,II
+TCGA-EW-A3U0-DX1_xmin113512_ymin48566_MPP-0.2500.png,TCGA-EW-A3U0,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIIA,61,17.48,,0,,III
+TCGA-EW-A6SB-DX1_xmin34625_ymin56578_MPP-0.2500.png,TCGA-EW-A6SB,EW,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage II,62,24.97,Basal,0,1.0,II
+TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0.2500.png,TCGA-GI-A2C9,GI,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,58,109.79,,0,,II
+TCGA-GM-A2DB-DX1_xmin50586_ymin43110_MPP-0.2500.png,TCGA-GM-A2DB,GM,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,62,79.04,Her2,0,0.0,II
+TCGA-GM-A2DD-DX1_xmin47260_ymin22408_MPP-0.2500.png,TCGA-GM-A2DD,GM,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage I,53,74.97,Normal,0,0.0,I
+TCGA-GM-A2DF-DX1_xmin50637_ymin43774_MPP-0.2500.png,TCGA-GM-A2DF,GM,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IIA,53,70.8,Basal,0,1.0,II
+TCGA-GM-A2DH-DX1_xmin50963_ymin56303_MPP-0.2500.png,TCGA-GM-A2DH,GM,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage I,58,72.04,Her2,0,0.0,I
+TCGA-GM-A2DI-DX1_xmin22802_ymin51060_MPP-0.2500.png,TCGA-GM-A2DI,GM,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage I,52,85.09,LumA,0,0.0,I
+TCGA-GM-A3XL-DX1_xmin29910_ymin15820_MPP-0.2500.png,TCGA-GM-A3XL,GM,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,49,69.25,Basal,0,1.0,II
+TCGA-HN-A2NL-DX1_xmin11931_ymin5764_MPP-0.2500.png,TCGA-HN-A2NL,HN,Infiltrating Lobular Carcinoma,Negative,Negative,Negative,,Stage IIA,56,2.6,Basal,0,1.0,II
+TCGA-LL-A441-DX1_xmin82006_ymin43121_MPP-0.2500.png,TCGA-LL-A441,LL,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,62,32.72,,0,,I
+TCGA-LL-A5YO-DX1_xmin36631_ymin44396_MPP-0.2500.png,TCGA-LL-A5YO,LL,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,50,14.45,Her2,0,0.0,I
+TCGA-LL-A73Y-DX1_xmin68117_ymin49445_MPP-0.2500.png,TCGA-LL-A73Y,LL,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IA,67,15.67,Basal,0,1.0,I
+TCGA-LL-A740-DX1_xmin39436_ymin24080_MPP-0.2500.png,TCGA-LL-A740,LL,Infiltrating Ductal Carcinoma,Negative,Negative,Equivocal,Negative,Stage IA,61,14.49,LumA,0,0.0,I
+TCGA-OL-A5D6-DX1_xmin115108_ymin40554_MPP-0.2500.png,TCGA-OL-A5D6,OL,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,71,36.27,Normal,1,0.0,II
+TCGA-OL-A5D7-DX1_xmin114443_ymin22490_MPP-0.2500.png,TCGA-OL-A5D7,OL,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,70,58.48,Basal,0,1.0,II
+TCGA-OL-A5RW-DX1_xmin5772_ymin6839_MPP-0.2500.png,TCGA-OL-A5RW,OL,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,40,36.33,Basal,0,1.0,II
+TCGA-OL-A66I-DX1_xmin38433_ymin22957_MPP-0.2500.png,TCGA-OL-A66I,OL,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,36,23.46,Basal,0,1.0,II
+TCGA-OL-A66P-DX1_xmin30143_ymin20310_MPP-0.2500.png,TCGA-OL-A66P,OL,Infiltrating Ductal Carcinoma,Negative,Negative,,Negative,Stage IIA,75,14.06,Her2,0,0.0,II
+TCGA-OL-A6VO-DX1_xmin88416_ymin188485_MPP-0.2500.png,TCGA-OL-A6VO,OL,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,Negative,Stage IA,43,28.19,Basal,0,1.0,I
+TCGA-OL-A97C-DX1_xmin68058_ymin32495_MPP-0.2500.png,TCGA-OL-A97C,OL,"Other, specify",Negative,Negative,,Negative,Stage IIB,67,8.9,Normal,0,0.0,II
+TCGA-S3-AA10-DX1_xmin43039_ymin23986_MPP-0.2500.png,TCGA-S3-AA10,S3,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIA,65,19.25,Basal,0,1.0,II
+TCGA-S3-AA15-DX1_xmin55486_ymin28926_MPP-0.2500.png,TCGA-S3-AA15,S3,Infiltrating Ductal Carcinoma,Negative,Negative,Negative,,Stage IIB,51,17.25,Basal,0,1.0,II

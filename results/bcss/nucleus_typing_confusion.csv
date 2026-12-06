@@ -1,0 +1,4 @@
+,pred:tumour,pred:stromal,pred:lymphocyte
+weak:tumour,238939,68795,22675
+weak:stromal,34172,122921,34733
+weak:lymphocyte,14161,42235,222404

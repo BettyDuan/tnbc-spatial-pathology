@@ -1,0 +1,10 @@
+compare,index,spearman rho,n
+"B, U-Net vs A, U-Net",penetration,0.8158592386433323,86
+"B, U-Net vs A, U-Net",abundance,0.9536770602386905,86
+"B, U-Net vs A, U-Net",rim_index,0.9646978021978021,64
+"B, U-Net vs B, pathologist",penetration,0.9316194160101892,86
+"B, U-Net vs B, pathologist",abundance,0.9975470541063258,86
+"B, U-Net vs B, pathologist",rim_index,0.8284606280375714,62
+"B, U-Net vs A, pathologist",penetration,0.705401198169725,86
+"B, U-Net vs A, pathologist",abundance,0.9510920326430491,86
+"B, U-Net vs A, pathologist",rim_index,0.7582533806753796,62

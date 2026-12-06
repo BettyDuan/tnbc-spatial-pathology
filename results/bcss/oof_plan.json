@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "all",
+  "insts": [
+   "A1",
+   "A2",
+   "A7",
+   "A8",
+   "AC",
+   "AN",
+   "AO",
+   "AQ",
+   "AR",
+   "BH",
+   "C8",
+   "D8",
+   "E2",
+   "E9",
+   "EW",
+   "GI",
+   "GM",
+   "HN",
+   "LL",
+   "OL",
+   "S3"
+  ],
+  "in_sample": true,
+  "scheme": "reuse",
+  "ckpt": "results/tissue_unet/unet_all.pt",
+  "n_rois": 151
+ },
+ {
+  "tag": "fold0",
+  "insts": [
+   "AR",
+   "C8",
+   "E2",
+   "GI",
+   "S3"
+  ],
+  "dest": "unet_check",
+  "scheme": "reuse",
+  "ckpt": "results/tissue_unet/unet_fold0.pt",
+  "n_rois": 38
+ }
+]

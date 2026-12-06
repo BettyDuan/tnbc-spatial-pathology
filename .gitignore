@@ -1,0 +1,24 @@
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Data: download separately (see README: Data)
+data/*
+!data/bcss_labels/
+
+# Model weights and large intermediates: regenerate with the pipeline
+*.pt
+*.pth
+*.npz
+*.npy
+*.parquet
+results/bcss/nuclei/
+results/bcss/uni_tiles/
+results/bcss/masks/*.png
+results/bcss/embedding_spaces/graphs/
+
+# Secrets
+.env
+*token*

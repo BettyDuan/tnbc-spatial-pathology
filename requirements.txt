@@ -1,0 +1,25 @@
+# Core analysis
+numpy
+pandas
+pyarrow            # parquet nuclei tables
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+Pillow
+matplotlib
+lifelines          # Cox models, Kaplan-Meier
+tabulate           # markdown tables in summary.md
+umap-learn         # UMAPs in embedding_spaces.py
+
+# Deep learning (GPU recommended; the Colab notebooks install these)
+torch
+torchvision
+segmentation-models-pytorch   # tissue U-Net
+timm                          # UNI backbone (gated model on Hugging Face)
+torchstain                    # Macenko stain normalisation
+
+# Nuclei detection (TensorFlow-based)
+stardist
+csbdeep
+tensorflow
